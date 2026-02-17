@@ -1,2 +1,2 @@
 # Javascript
-Curso de Javascript Curso em Video
+Curso de Javascript CEV2019
